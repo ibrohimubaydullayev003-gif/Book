@@ -1,0 +1,12 @@
+{% if book %}
+    {{book.title}}
+    {{book.author}}
+    {{book.pages}}
+    {{book.year}}
+    {{book.color}}
+    {{book.price}}
+    <img src="{{book.photo.url}}" alt="rasim yo'q"
+
+{%else%}
+    <h1>Ma'lumot mavjud emas</h1>
+{% endif %}
